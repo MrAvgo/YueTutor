@@ -1,1 +1,10 @@
-{"date":"2026-12-06","lyric":{"cantonese":"原諒我這一生不羈放縱愛自由","jyutping":"jyun4 loeng6 ngo5 ze5 jat1 sang1 bat1 gei1 fong3 zung3 oi3 zi6 jau4","mandarin":"原谅我这一生不羁放纵爱自由","source":"Beyond《海闊天空》"},"sentence":{"cantonese":"由屋企直行去街市買燒鵝，俾錢記住帶定銀紙，食完返屋企瞓覺。","jyutping":"jau4 uk1 kei2 zik6 hang4 heoi3 gaai1 si5 maai5 siu1 ngo2, bei2 cin4 gei3 zyu6 daai3 ding6 ngan4 zi2, sik6 jyun4 faan1 uk1 kei2 fan3 gaau3.","mandarin":"从家里直走去街市买烧鹅，给钱记得带好纸币，吃完回家睡觉。"},"theme":"复习+趣味","tip":"入聲 -k 要短促收住：「直 zik6」「食 sik6」讀完舌根一頂就停，唔好拖長讀成 zik6-uh；客家話同樣保留 -k 入聲，可以直接借力。","weekday":"周日","words":[{"cantonese":"直行","hakka":"直 chit、行 hang（近似）","jyutping":"zik6 hang4","mandarin":"直走"},{"cantonese":"銀紙","hakka":"銀 ngiun、紙 zhi（近似）","jyutping":"ngan4 zi2","mandarin":"纸币"},{"cantonese":"燒鵝","hakka":"燒 seu、鵝 ngo（近似）","jyutping":"siu1 ngo2","mandarin":"烧鹅"},{"cantonese":"俾錢","hakka":"俾 bi、錢 cien（近似）","jyutping":"bei2 cin4","mandarin":"给钱、付钱"},{"cantonese":"瞓覺","hakka":"瞓 fun、覺 gau（近似）","jyutping":"fan3 gaau3","mandarin":"睡觉"}]}
+{"date": "2026-12-07", "weekday": "周一", "theme": "问候与礼貌",
+ "words": [
+  {"cantonese": "你好", "jyutping": "nei5 hou2", "hakka": "ni ho", "mandarin": "你好"},
+  {"cantonese": "唔該", "jyutping": "m4 goi1", "hakka": "m goi", "mandarin": "谢谢（麻烦别人时说）"},
+  {"cantonese": "請問", "jyutping": "cing2 man6", "hakka": "ciang mun", "mandarin": "请问"},
+  {"cantonese": "你好嗎", "jyutping": "nei5 hou2 maa3", "hakka": "ni ho ma", "mandarin": "你好吗"},
+  {"cantonese": "再見", "jyutping": "zoi3 gin3", "hakka": "zai gien", "mandarin": "再见"}
+ ],
+ "sentence": {"cantonese": "你好，我係新嚟嘅同事，請多多指教。", "jyutping": "nei5 hou2, ngo5 hai6 san1 lai4 ge3 tung4 si6, cing2 do1 do1 zi2 gaau3.", "mandarin": "你好，我是新来的同事，请多多指教。"},
+ "tip": "「唔該」同「多謝」要分開用：請人幫手、借過、畀錢嗰陣講「唔該」；收到禮物、受人恩惠嗰陣先講「多謝」。客家話一句「謝謝」包晒，粵語要分場合——分得啱即刻地道好多。"}
