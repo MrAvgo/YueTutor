@@ -1,1 +1,10 @@
-{"date":"2026-12-12","sentence":{"cantonese":"星期六朝早，我哋一家人去公園散步。","jyutping":"sing3 kei4 luk6 ziu1 zou2, ngo5 dei6 jat1 gaa1 jan4 heoi3 gung1 jyun2 saan3 bou6.","mandarin":"星期六早上，我们一家人去公园散步。"},"theme":"家庭·日常","tip":"阿媽 maa1、家 gaa1 入面嘅 aa 係長元音，要拉長嚟讀；客家話嘅 a 較短，讀成 ma、ga 就變咗味。記住：粵語 aa ≈ 客家話 a 拉長一倍，開口大啲、拖長啲就啱。","weekday":"周六","words":[{"cantonese":"阿媽","hakka":"a ma","jyutping":"aa3 maa1","mandarin":"妈妈"},{"cantonese":"細佬","hakka":"se lau","jyutping":"sai3 lou2","mandarin":"弟弟"},{"cantonese":"老公","hakka":"lo gung","jyutping":"lou5 gung1","mandarin":"丈夫"},{"cantonese":"老婆","hakka":"lo po","jyutping":"lou5 po4","mandarin":"妻子"},{"cantonese":"一家人","hakka":"yit ga ngin","jyutping":"jat1 gaa1 jan4","mandarin":"一家人"}]}
+{"date": "2026-12-13", "weekday": "周日", "theme": "复习 + 趣味",
+ "words": [
+  {"cantonese": "請問", "jyutping": "ceng2 man6", "hakka": "qiang3 mun4", "mandarin": "请问"},
+  {"cantonese": "幾多錢", "jyutping": "gei2 do1 cin4", "hakka": "gi3 do1 qian2", "mandarin": "多少钱"},
+  {"cantonese": "菠蘿包", "jyutping": "bo1 lo4 baau1", "hakka": "bo1 lo2 bau1", "mandarin": "菠萝包"},
+  {"cantonese": "轉左", "jyutping": "zyun3 zo2", "hakka": "zon3 zo3", "mandarin": "左转"},
+  {"cantonese": "一家人", "jyutping": "jat1 gaa1 jan4", "hakka": "id5 ga1 ngin2", "mandarin": "一家人"}
+ ],
+ "sentence": {"cantonese": "一家人得閒飲茶，幾開心呀！", "jyutping": "jat1 gaa1 jan4 dak1 haan4 jam2 caa4, gei2 hoi1 sam1 aa3!", "mandarin": "一家人有空喝茶，多开心呀！（俚语「得闲饮茶」也表示有空聚一聚）"},
+ "tip": "「转」在粤语分两个音：身体/车辆转向读 zyun3（转左 zyun3 zo2、转右 zyun3 jau6），转移/换状态才读 zyun2（转移 zyun2 ji4）。客家话只有一个音，最容易读错，记牢：转弯方向用 zyun3。"}
