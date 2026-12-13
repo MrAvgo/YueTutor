@@ -1,10 +1,10 @@
-{"date": "2026-12-13", "weekday": "周日", "theme": "复习 + 趣味",
+{"date": "2026-12-14", "weekday": "周一", "theme": "问候与礼貌",
  "words": [
-  {"cantonese": "請問", "jyutping": "cing2 man6", "hakka": "qiang3 mun4", "mandarin": "请问"},
-  {"cantonese": "幾多錢", "jyutping": "gei2 do1 cin4", "hakka": "gi3 do1 qian2", "mandarin": "多少钱"},
-  {"cantonese": "菠蘿包", "jyutping": "bo1 lo4 baau1", "hakka": "bo1 lo2 bau1", "mandarin": "菠萝包"},
-  {"cantonese": "轉左", "jyutping": "zyun3 zo2", "hakka": "zon3 zo3", "mandarin": "左转"},
-  {"cantonese": "一家人", "jyutping": "jat1 gaa1 jan4", "hakka": "id5 ga1 ngin2", "mandarin": "一家人"}
+  {"cantonese": "唔該借借", "jyutping": "m4 goi1 ze3 ze3", "hakka": "m2 goi1 zia4 zia4", "mandarin": "麻烦让一让"},
+  {"cantonese": "歡迎", "jyutping": "fun1 jing4", "hakka": "fon1 ngiang2", "mandarin": "欢迎"},
+  {"cantonese": "拜拜", "jyutping": "baai1 baai3", "hakka": "bai4 bai4", "mandarin": "拜拜、再见（口语）"},
+  {"cantonese": "聽日見", "jyutping": "ting1 jat6 gin3", "hakka": "tang1 ngit5 gien4", "mandarin": "明天见"},
+  {"cantonese": "保重", "jyutping": "bou2 zung6", "hakka": "bau3 cung1", "mandarin": "保重"}
  ],
- "sentence": {"cantonese": "一家人得閒飲茶，幾開心呀！", "jyutping": "jat1 gaa1 jan4 dak1 haan4 jam2 caa4, gei2 hoi1 sam1 aa3!", "mandarin": "一家人有空喝茶，多开心呀！（俚语「得闲饮茶」也表示有空聚一聚）"},
- "tip": "「转」在粤语分两个音：身体/车辆转向读 zyun3（转左 zyun3 zo2、转右 zyun3 jau6），转移/换状态才读 zyun2（转移 zyun2 ji4）。客家话只有一个音，最容易读错，记牢：转弯方向用 zyun3。"}
+ "sentence": {"cantonese": "唔該借借，我想入去，聽日見啦，拜拜！", "jyutping": "m4 goi1 ze3 ze3, ngo5 soeng2 jap6 heoi3, ting1 jat6 gin3 laa1, baai1 baai3!", "mandarin": "麻烦让一让，我想进去，明天见啦，拜拜！"},
+ "tip": "「拜拜」粤语读 baai1 baai3：第一字高平、第二字降到中平，不要两个都读成普通话的去声；「聽日」嘅「日」jat6 是入声，-t 收尾短促，舌尖抵住上齿龈就停，不要拖长。"}
