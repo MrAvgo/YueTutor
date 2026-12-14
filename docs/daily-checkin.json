@@ -1,10 +1,1 @@
-{"date": "2026-12-14", "weekday": "周一", "theme": "问候与礼貌",
- "words": [
-  {"cantonese": "唔該借借", "jyutping": "m4 goi1 ze3 ze3", "hakka": "m2 goi1 zia4 zia4", "mandarin": "麻烦让一让"},
-  {"cantonese": "歡迎", "jyutping": "fun1 jing4", "hakka": "fon1 ngiang2", "mandarin": "欢迎"},
-  {"cantonese": "拜拜", "jyutping": "baai1 baai3", "hakka": "bai4 bai4", "mandarin": "拜拜、再见（口语）"},
-  {"cantonese": "聽日見", "jyutping": "ting1 jat6 gin3", "hakka": "tang1 ngit5 gien4", "mandarin": "明天见"},
-  {"cantonese": "保重", "jyutping": "bou2 zung6", "hakka": "bau3 cung1", "mandarin": "保重"}
- ],
- "sentence": {"cantonese": "唔該借借，我想入去，聽日見啦，拜拜！", "jyutping": "m4 goi1 ze3 ze3, ngo5 soeng2 jap6 heoi3, ting1 jat6 gin3 laa1, baai1 baai3!", "mandarin": "麻烦让一让，我想进去，明天见啦，拜拜！"},
- "tip": "「拜拜」粤语读 baai1 baai3：第一字高平、第二字降到中平，不要两个都读成普通话的去声；「聽日」嘅「日」jat6 是入声，-t 收尾短促，舌尖抵住上齿龈就停，不要拖长。"}
+{"date":"2026-12-15","sentence":{"cantonese":"今晚八點半，我哋一齊食飯啦。","jyutping":"gam1 maan5 baat3 dim2 bun3, ngo5 dei6 jat1 cai4 sik6 faan6 laa1.","mandarin":"今晚八点半，我们一起吃饭吧。"},"theme":"数字·时间·钱","tip":"「晚 maan5」同「萬 maan6」只差聲調：晚係第5聲（低處微微升起），萬係第6聲（低平、唔升），講錯意思全變。另外八 baat3、一 jat1 係入聲，-t 收尾要短促即停、唔好拖長——客家話都有入聲，呢點你有優勢，記得粵語入聲更短更急就得。","weekday":"周二","words":[{"cantonese":"八十","hakka":"bat-sip","jyutping":"baat3 sap6","mandarin":"八十"},{"cantonese":"九十","hakka":"giu-sip","jyutping":"gau2 sap6","mandarin":"九十"},{"cantonese":"一萬","hakka":"yit-van","jyutping":"jat1 maan6","mandarin":"一万"},{"cantonese":"下晝","hakka":"ha-zu","jyutping":"haa6 zau3","mandarin":"下午"},{"cantonese":"今晚","hakka":"gim-van","jyutping":"gam1 maan5","mandarin":"今晚"}]}
