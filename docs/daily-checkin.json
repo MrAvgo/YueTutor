@@ -1,1 +1,10 @@
-{"date":"2026-12-16","sentence":{"cantonese":"唔該，一籠燒賣同埋一碗白粥。","jyutping":"m4 goi1, jat1 lung4 siu1 maai2 tung4 maai4 jat1 wun2 baak6 zuk1.","mandarin":"麻烦，一笼烧卖和一碗白粥。"},"theme":"食物·饮品","tip":"「白 baak6、粥 zuk1」都是入声字，尾音 -k 要短促收住、不要拖长；「白」里的 aa 是长元音，比客家话短 a 拉得更开、更长，先拉长 aa 再用 -k 急收。","weekday":"周三","words":[{"cantonese":"白粥","hakka":"pag zug","jyutping":"baak6 zuk1","mandarin":"白粥"},{"cantonese":"燒賣","hakka":"sau mai","jyutping":"siu1 maai2","mandarin":"烧卖"},{"cantonese":"蘿蔔糕","hakka":"lo ped gau","jyutping":"lo4 baak6 gou1","mandarin":"萝卜糕"},{"cantonese":"奶黃包","hakka":"nen vong bau","jyutping":"naai5 wong4 baau1","mandarin":"奶黄包"},{"cantonese":"豆腐花","hakka":"teu fu fa","jyutping":"dau6 fu6 faa1","mandarin":"豆腐脑/豆花"}]}
+{"date": "2026-12-17", "weekday": "周四", "theme": "出行·方向",
+ "words": [
+  {"cantonese": "月台", "jyutping": "jyut6 toi4", "hakka": "ngiet toi", "mandarin": "月台（站台）"},
+  {"cantonese": "上車", "jyutping": "soeng5 ce1", "hakka": "song ca", "mandarin": "上车"},
+  {"cantonese": "尾班車", "jyutping": "mei5 baan1 ce1", "hakka": "mi ban ca", "mandarin": "末班车"},
+  {"cantonese": "塞車", "jyutping": "sak1 ce1", "hakka": "set ca", "mandarin": "堵车"},
+  {"cantonese": "停車場", "jyutping": "ting4 ce1 coeng4", "hakka": "tin ca cong", "mandarin": "停车场"}
+ ],
+ "sentence": {"cantonese": "尾班車幾點開呀？喺邊個月台上車？", "jyutping": "mei5 baan1 ce1 gei2 dim2 hoi1 aa3? hai2 bin1 go3 jyut6 toi4 soeng5 ce1?", "mandarin": "末班车几点开？在哪个月台上车？"},
+ "tip": "「車」粤语读 ce1，元音是短促的 e、嘴型收小，不要按客家话读成 ca；「塞」sak1 是 -k 入声，尾音一收即停，不要拖长。"}
