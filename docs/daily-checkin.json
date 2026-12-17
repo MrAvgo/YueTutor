@@ -1,10 +1,10 @@
-{"date": "2026-12-17", "weekday": "周四", "theme": "出行·方向",
+{"date": "2026-12-18", "weekday": "周五", "theme": "购物·砍价",
  "words": [
-  {"cantonese": "月台", "jyutping": "jyut6 toi4", "hakka": "ngiet toi", "mandarin": "月台（站台）"},
-  {"cantonese": "上車", "jyutping": "soeng5 ce1", "hakka": "song ca", "mandarin": "上车"},
-  {"cantonese": "尾班車", "jyutping": "mei5 baan1 ce1", "hakka": "mi ban ca", "mandarin": "末班车"},
-  {"cantonese": "塞車", "jyutping": "sak1 ce1", "hakka": "set ca", "mandarin": "堵车"},
-  {"cantonese": "停車場", "jyutping": "ting4 ce1 coeng4", "hakka": "tin ca cong", "mandarin": "停车场"}
+  {"cantonese": "老闆", "jyutping": "lou5 baan2", "hakka": "lo ban", "mandarin": "老板"},
+  {"cantonese": "最平", "jyutping": "zeoi3 peng4", "hakka": "zui piang", "mandarin": "最便宜"},
+  {"cantonese": "兩件", "jyutping": "loeng5 gin6", "hakka": "liong kian", "mandarin": "两件"},
+  {"cantonese": "膠袋", "jyutping": "gaau1 doi6", "hakka": "gau toi", "mandarin": "塑料袋"},
+  {"cantonese": "收據", "jyutping": "sau1 geoi3", "hakka": "su gi", "mandarin": "收据 / 小票"}
  ],
- "sentence": {"cantonese": "尾班車幾點開呀？喺邊個月台上車？", "jyutping": "mei5 baan1 ce1 gei2 dim2 hoi1 aa3? hai2 bin1 go3 jyut6 toi4 soeng5 ce1?", "mandarin": "末班车几点开？在哪个月台上车？"},
- "tip": "「車」粤语读 ce1，元音是短促的 e、嘴型收小，不要按客家话读成 ca；「塞」sak1 是 -k 入声，尾音一收即停，不要拖长。"}
+ "sentence": {"cantonese": "老闆，買兩件最平幾多呀？俾個膠袋，唔該俾埋收據。", "jyutping": "lou5 baan2, maai5 loeng5 gin6 zeoi3 peng4 gei2 do1 aa3? bei2 go3 gaau1 doi6, m4 goi1 bei2 maai4 sau1 geoi3.", "mandarin": "老板，买两件最便宜多少钱呀？给个塑料袋，麻烦把收据也给我。"},
+ "tip": "粤语 aa 是长元音，要拉长：膠 gaau1、買 maai5、埋 maai4。客家话 a 偏短，容易读成短促的 a，粤语听起来就像少了一拍；读 gaau1 / maai5 时把 aa 拖长一点，袋 doi6、據 geoi3 则收短、干净收尾。"}
