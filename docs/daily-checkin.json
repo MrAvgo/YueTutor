@@ -1,10 +1,10 @@
-{"date": "2026-12-18", "weekday": "周五", "theme": "购物·砍价",
+{"date": "2026-12-19", "weekday": "周六", "theme": "家庭·日常",
  "words": [
-  {"cantonese": "老闆", "jyutping": "lou5 baan2", "hakka": "lo ban", "mandarin": "老板"},
-  {"cantonese": "最平", "jyutping": "zeoi3 peng4", "hakka": "zui piang", "mandarin": "最便宜"},
-  {"cantonese": "兩件", "jyutping": "loeng5 gin6", "hakka": "liong kian", "mandarin": "两件"},
-  {"cantonese": "膠袋", "jyutping": "gaau1 doi6", "hakka": "gau toi", "mandarin": "塑料袋"},
-  {"cantonese": "收據", "jyutping": "sau1 geoi3", "hakka": "su gi", "mandarin": "收据 / 小票"}
+  {"cantonese": "阿爷", "jyutping": "aa3 je4", "hakka": "a ya", "mandarin": "爷爷（爸爸的爸爸）"},
+  {"cantonese": "阿嫲", "jyutping": "aa3 maa4", "hakka": "a ma", "mandarin": "奶奶（爸爸的妈妈）"},
+  {"cantonese": "执屋", "jyutping": "zap1 uk1", "hakka": "zip vuk", "mandarin": "收拾屋子"},
+  {"cantonese": "洗衫", "jyutping": "sai2 saam1", "hakka": "se sam", "mandarin": "洗衣服"},
+  {"cantonese": "煮饭", "jyutping": "zyu2 faan6", "hakka": "zu fan", "mandarin": "做饭"}
  ],
- "sentence": {"cantonese": "老闆，買兩件最平幾多呀？俾個膠袋，唔該俾埋收據。", "jyutping": "lou5 baan2, maai5 loeng5 gin6 zeoi3 peng4 gei2 do1 aa3? bei2 go3 gaau1 doi6, m4 goi1 bei2 maai4 sau1 geoi3.", "mandarin": "老板，买两件最便宜多少钱呀？给个塑料袋，麻烦把收据也给我。"},
- "tip": "粤语 aa 是长元音，要拉长：膠 gaau1、買 maai5、埋 maai4。客家话 a 偏短，容易读成短促的 a，粤语听起来就像少了一拍；读 gaau1 / maai5 时把 aa 拖长一点，袋 doi6、據 geoi3 则收短、干净收尾。"}
+ "sentence": {"cantonese": "今日星期六，我返屋企帮阿嫲执屋，夜晚一齐煮饭食。", "jyutping": "gam1 jat6 sing1 kei4 luk6, ngo5 faan1 uk1 kei2 bong1 aa3 maa4 zap1 uk1, je6 maan5 jat1 cai4 zyu2 faan6 sik6.", "mandarin": "今天星期六，我回家帮奶奶收拾屋子，晚上一起做饭吃。"},
+ "tip": "阿嫲 maa4、洗衫 saam1 里的 aa 是长元音，要拉长读，唔好读成客家话短短的 ma、sam；执屋 zap1 uk1 是入声，-p、-k 收尾短促一收就停，唔好拖长。"}
