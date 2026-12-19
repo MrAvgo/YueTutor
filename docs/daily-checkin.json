@@ -1,10 +1,1 @@
-{"date": "2026-12-19", "weekday": "周六", "theme": "家庭·日常",
- "words": [
-  {"cantonese": "阿爷", "jyutping": "aa3 je4", "hakka": "a ya", "mandarin": "爷爷（爸爸的爸爸）"},
-  {"cantonese": "阿嫲", "jyutping": "aa3 maa4", "hakka": "a ma", "mandarin": "奶奶（爸爸的妈妈）"},
-  {"cantonese": "执屋", "jyutping": "zap1 uk1", "hakka": "zip vuk", "mandarin": "收拾屋子"},
-  {"cantonese": "洗衫", "jyutping": "sai2 saam1", "hakka": "se sam", "mandarin": "洗衣服"},
-  {"cantonese": "煮饭", "jyutping": "zyu2 faan6", "hakka": "zu fan", "mandarin": "做饭"}
- ],
- "sentence": {"cantonese": "今日星期六，我返屋企帮阿嫲执屋，夜晚一齐煮饭食。", "jyutping": "gam1 jat6 sing1 kei4 luk6, ngo5 faan1 uk1 kei2 bong1 aa3 maa4 zap1 uk1, je6 maan5 jat1 cai4 zyu2 faan6 sik6.", "mandarin": "今天星期六，我回家帮奶奶收拾屋子，晚上一起做饭吃。"},
- "tip": "阿嫲 maa4、洗衫 saam1 里的 aa 是长元音，要拉长读，唔好读成客家话短短的 ma、sam；执屋 zap1 uk1 是入声，-p、-k 收尾短促一收就停，唔好拖长。"}
+{"date":"2026-12-20","sentence":{"cantonese":"唔怕慢，最怕站。","jyutping":"m4 paa3 maan6, zeoi3 paa3 zaam6.","mandarin":"粤语俚语：不怕慢，只怕停下来不动。"},"theme":"复习 + 趣味","tip":"粤语 aa 是长元音，要拉长：今晚 maan5、慢 maan6 里的 aa 比客家话的短 a 长一截，读短了容易听成别的音；另外「聽日見」的 jat6 是入声，-t 收尾要短促收住，别拖长。","weekday":"周日","words":[{"cantonese":"聽日見","hakka":"tang ngit gien","jyutping":"ting1 jat6 gin3","mandarin":"明天见"},{"cantonese":"今晚","hakka":"gim van","jyutping":"gam1 maan5","mandarin":"今晚 / 今天晚上"},{"cantonese":"豆腐花","hakka":"teu fu fa","jyutping":"dau6 fu6 faa1","mandarin":"豆腐脑"},{"cantonese":"尾班車","hakka":"mui ban cha","jyutping":"mei5 baan1 ce1","mandarin":"末班车"},{"cantonese":"收據","hakka":"su gi","jyutping":"sau1 geoi3","mandarin":"收据 / 发票凭证"}]}
