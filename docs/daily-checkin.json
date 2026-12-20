@@ -1,1 +1,10 @@
-{"date":"2026-12-20","sentence":{"cantonese":"唔怕慢，最怕站。","jyutping":"m4 paa3 maan6, zeoi3 paa3 zaam6.","mandarin":"粤语俚语：不怕慢，只怕停下来不动。"},"theme":"复习 + 趣味","tip":"粤语 aa 是长元音，要拉长：今晚 maan5、慢 maan6 里的 aa 比客家话的短 a 长一截，读短了容易听成别的音；另外「聽日見」的 jat6 是入声，-t 收尾要短促收住，别拖长。","weekday":"周日","words":[{"cantonese":"聽日見","hakka":"tang ngit gien","jyutping":"ting1 jat6 gin3","mandarin":"明天见"},{"cantonese":"今晚","hakka":"gim van","jyutping":"gam1 maan5","mandarin":"今晚 / 今天晚上"},{"cantonese":"豆腐花","hakka":"teu fu fa","jyutping":"dau6 fu6 faa1","mandarin":"豆腐脑"},{"cantonese":"尾班車","hakka":"mui ban cha","jyutping":"mei5 baan1 ce1","mandarin":"末班车"},{"cantonese":"收據","hakka":"su gi","jyutping":"sau1 geoi3","mandarin":"收据 / 发票凭证"}]}
+{"date": "2026-12-21", "weekday": "周一", "theme": "问候与礼貌",
+ "words": [
+  {"cantonese": "午安", "jyutping": "ng5 on1", "hakka": "ng on", "mandarin": "午安"},
+  {"cantonese": "晚安", "jyutping": "maan5 on1", "hakka": "van on", "mandarin": "晚安"},
+  {"cantonese": "有心", "jyutping": "jau5 sam1", "hakka": "iu sim", "mandarin": "谢谢关心／有心了"},
+  {"cantonese": "慢慢嚟", "jyutping": "maan6 maan6 lai4", "hakka": "man man loi", "mandarin": "慢慢来，别急"},
+  {"cantonese": "身體健康", "jyutping": "san1 tai2 gin6 hong1", "hakka": "sin ti kian kong", "mandarin": "身体健康"}
+ ],
+ "sentence": {"cantonese": "午安，有心晒，你都身體健康，慢慢嚟唔使急。", "jyutping": "ng5 on1, jau5 sam1 saai3, nei5 dou1 san1 tai2 gin6 hong1, maan6 maan6 lai4 m4 sai2 gap1.", "mandarin": "午安，谢谢你的关心，你也身体健康，慢慢来不用急。"},
+ "tip": "「午 ng5」只有一个 ng 鼻音、没有元音，舌根贴住直接哼出来，不要加成「嗯午」；「晚 maan5／慢 maan6」的 aa 要拉长，客家话短 a 容易念得太短。"}
