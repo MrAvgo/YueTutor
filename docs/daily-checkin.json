@@ -1,10 +1,1 @@
-{"date": "2026-12-21", "weekday": "周一", "theme": "问候与礼貌",
- "words": [
-  {"cantonese": "午安", "jyutping": "ng5 on1", "hakka": "ng on", "mandarin": "午安"},
-  {"cantonese": "晚安", "jyutping": "maan5 on1", "hakka": "van on", "mandarin": "晚安"},
-  {"cantonese": "有心", "jyutping": "jau5 sam1", "hakka": "iu sim", "mandarin": "谢谢关心／有心了"},
-  {"cantonese": "慢慢嚟", "jyutping": "maan6 maan6 lai4", "hakka": "man man loi", "mandarin": "慢慢来，别急"},
-  {"cantonese": "身體健康", "jyutping": "san1 tai2 gin6 hong1", "hakka": "sin ti kian kong", "mandarin": "身体健康"}
- ],
- "sentence": {"cantonese": "午安，有心晒，你都身體健康，慢慢嚟唔使急。", "jyutping": "ng5 on1, jau5 sam1 saai3, nei5 dou1 san1 tai2 gin6 hong1, maan6 maan6 lai4 m4 sai2 gap1.", "mandarin": "午安，谢谢你的关心，你也身体健康，慢慢来不用急。"},
- "tip": "「午 ng5」只有一个 ng 鼻音、没有元音，舌根贴住直接哼出来，不要加成「嗯午」；「晚 maan5／慢 maan6」的 aa 要拉长，客家话短 a 容易念得太短。"}
+{"date":"2026-12-22","sentence":{"cantonese":"尋日嗰件三百蚊，我用八達通俾咗喇。","jyutping":"cam4 jat6 go2 gin6 saam1 baak3 man1, ngo5 jung6 baat3 daat6 tung1 bei2 zo2 laa3.","mandarin":"昨天那件三百块，我用八达通付了。"},"theme":"数字·时间·钱","tip":"入声别拖长：百 baak3、八 baat3、达 daat6、日 jat6 都是 -k/-t 收尾、短促一收；但「百」的 aa 是长元音，要读 baak3，不能按客家话短 a 读成 bak。","weekday":"周二","words":[{"cantonese":"三百","hakka":"sam bak","jyutping":"saam1 baak3","mandarin":"三百"},{"cantonese":"五千","hakka":"ng cien","jyutping":"ng5 cin1","mandarin":"五千"},{"cantonese":"尋日","hakka":"cim ngit","jyutping":"cam4 jat6","mandarin":"昨天"},{"cantonese":"後日","hakka":"heu ngit","jyutping":"hau6 jat6","mandarin":"后天"},{"cantonese":"八達通","hakka":"bat tat tung","jyutping":"baat3 daat6 tung1","mandarin":"八达通（香港交通储值卡）"}]}
