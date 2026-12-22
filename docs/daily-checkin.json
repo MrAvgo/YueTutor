@@ -1,1 +1,10 @@
-{"date":"2026-12-22","sentence":{"cantonese":"尋日嗰件三百蚊，我用八達通俾咗喇。","jyutping":"cam4 jat6 go2 gin6 saam1 baak3 man1, ngo5 jung6 baat3 daat6 tung1 bei2 zo2 laa3.","mandarin":"昨天那件三百块，我用八达通付了。"},"theme":"数字·时间·钱","tip":"入声别拖长：百 baak3、八 baat3、达 daat6、日 jat6 都是 -k/-t 收尾、短促一收；但「百」的 aa 是长元音，要读 baak3，不能按客家话短 a 读成 bak。","weekday":"周二","words":[{"cantonese":"三百","hakka":"sam bak","jyutping":"saam1 baak3","mandarin":"三百"},{"cantonese":"五千","hakka":"ng cien","jyutping":"ng5 cin1","mandarin":"五千"},{"cantonese":"尋日","hakka":"cim ngit","jyutping":"cam4 jat6","mandarin":"昨天"},{"cantonese":"後日","hakka":"heu ngit","jyutping":"hau6 jat6","mandarin":"后天"},{"cantonese":"八達通","hakka":"bat tat tung","jyutping":"baat3 daat6 tung1","mandarin":"八达通（香港交通储值卡）"}]}
+{"date": "2026-12-23", "weekday": "周三", "theme": "食物·饮品",
+ "words": [
+  {"cantonese": "腸粉", "jyutping": "coeng4 fan2", "hakka": "cong2 fun3", "mandarin": "肠粉"},
+  {"cantonese": "蝦餃", "jyutping": "haa1 gaau2", "hakka": "ha1 gau3", "mandarin": "虾饺"},
+  {"cantonese": "檸檬茶", "jyutping": "ning4 mung1 caa4", "hakka": "lin2 mung1 ca2", "mandarin": "柠檬茶"},
+  {"cantonese": "炒飯", "jyutping": "caau2 faan6", "hakka": "cau3 fan4", "mandarin": "炒饭"},
+  {"cantonese": "魚蛋", "jyutping": "jyu4 daan2", "hakka": "ng2 dan4", "mandarin": "鱼蛋（鱼丸）"}
+ ],
+ "sentence": {"cantonese": "唔該嚟一份腸粉，再加一杯凍檸檬茶。", "jyutping": "m4 goi1 lai4 jat1 fan6 coeng4 fan2, zoi3 gaa1 jat1 bui1 dung3 ning4 mung1 caa4.", "mandarin": "麻烦来一份肠粉，再加一杯冻柠檬茶。"},
+ "tip": "粤语 aa 是长元音，要张大口拖长少少：蝦 haa1、茶 caa4、加 gaa1 都系长 aa，唔好读成客家话咁短嘅 a；读短咗，蝦餃同茶都会显得唔够地道。"}
