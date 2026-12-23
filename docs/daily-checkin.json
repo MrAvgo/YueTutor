@@ -1,10 +1,10 @@
-{"date": "2026-12-23", "weekday": "周三", "theme": "食物·饮品",
+{"date": "2026-12-24", "weekday": "周四", "theme": "出行·方向",
  "words": [
-  {"cantonese": "腸粉", "jyutping": "coeng4 fan2", "hakka": "cong2 fun3", "mandarin": "肠粉"},
-  {"cantonese": "蝦餃", "jyutping": "haa1 gaau2", "hakka": "ha1 gau3", "mandarin": "虾饺"},
-  {"cantonese": "檸檬茶", "jyutping": "ning4 mung1 caa4", "hakka": "lin2 mung1 ca2", "mandarin": "柠檬茶"},
-  {"cantonese": "炒飯", "jyutping": "caau2 faan6", "hakka": "cau3 fan4", "mandarin": "炒饭"},
-  {"cantonese": "魚蛋", "jyutping": "jyu4 daan2", "hakka": "ng2 dan4", "mandarin": "鱼蛋（鱼丸）"}
+  {"cantonese": "出口", "jyutping": "ceot1 hau2", "hakka": "cit-khiu", "mandarin": "出口"},
+  {"cantonese": "入口", "jyutping": "jap6 hau2", "hakka": "ngip-khiu", "mandarin": "入口"},
+  {"cantonese": "天橋", "jyutping": "tin1 kiu4", "hakka": "thien-khiau", "mandarin": "天桥"},
+  {"cantonese": "機場", "jyutping": "gei1 coeng4", "hakka": "ki-chhong", "mandarin": "机场"},
+  {"cantonese": "碼頭", "jyutping": "maa5 tau4", "hakka": "ma-theu", "mandarin": "码头"}
  ],
- "sentence": {"cantonese": "唔該嚟一份腸粉，再加一杯凍檸檬茶。", "jyutping": "m4 goi1 lai4 jat1 fan6 coeng4 fan2, zoi3 gaa1 jat1 bui1 dung3 ning4 mung1 caa4.", "mandarin": "麻烦来一份肠粉，再加一杯冻柠檬茶。"},
- "tip": "粤语 aa 是长元音，要张大口拖长少少：蝦 haa1、茶 caa4、加 gaa1 都系长 aa，唔好读成客家话咁短嘅 a；读短咗，蝦餃同茶都会显得唔够地道。"}
+ "sentence": {"cantonese": "唔該，機場巴士喺邊個出口等呀？", "jyutping": "m4 goi1, gei1 coeng4 baa1 si2 hai2 bin1 go3 ceot1 hau2 dang2 aa3?", "mandarin": "请问，机场巴士在哪个出口等呀？"},
+ "tip": "「出 ceot1、入 jap6」都是入声：尾音 -t / -p 要短促收干净，像客家话入声一样一收就停，不要拖长、不要在后面加元音。"}
