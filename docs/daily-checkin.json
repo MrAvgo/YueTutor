@@ -1,1 +1,10 @@
-{"date":"2026-12-25","sentence":{"cantonese":"唔該，呢件衫可唔可以試身呀？啱身我即刻俾現金。","jyutping":"m4 goi1, ni1 gin6 saam1 ho2 m4 ho2 ji5 si3 san1 aa3? ngaam1 san1 ngo5 zik1 hak1 bei2 jin6 gam1.","mandarin":"麻烦，这件衣服可以试穿吗？合身我马上付现金。"},"theme":"购物·砍价","tip":"啱身 ngaam1、顏色 ngaan4 开头的 ng- 声母别丢（客家话「我、颜」也有这个声母，可直接迁移）；顏色 sik1 是入声，-k 收尾要短促，别读成普通话的 si。","weekday":"周五","words":[{"cantonese":"大減價","hakka":"tai gam ga","jyutping":"daai6 gaam2 gaa3","mandarin":"大减价 / 大促销"},{"cantonese":"試身","hakka":"si sin","jyutping":"si3 san1","mandarin":"试穿"},{"cantonese":"啱身","hakka":"ngam sin","jyutping":"ngaam1 san1","mandarin":"合身"},{"cantonese":"顏色","hakka":"ngan set","jyutping":"ngaan4 sik1","mandarin":"颜色"},{"cantonese":"現金","hakka":"hien gim","jyutping":"jin6 gam1","mandarin":"现金"}]}
+{"date": "2026-12-26", "weekday": "周六", "theme": "家庭·日常",
+ "words": [
+  {"cantonese": "掃地", "jyutping": "sou3 dei6", "hakka": "sau4 ti4", "mandarin": "扫地"},
+  {"cantonese": "抹枱", "jyutping": "mut3 toi2", "hakka": "mat5 toi2", "mandarin": "擦桌子"},
+  {"cantonese": "晾衫", "jyutping": "long6 saam1", "hakka": "long4 sam1", "mandarin": "晾衣服"},
+  {"cantonese": "買餸", "jyutping": "maai5 sung3", "hakka": "mai1 sung4", "mandarin": "买菜（食材）"},
+  {"cantonese": "煲湯", "jyutping": "bou1 tong1", "hakka": "bau1 tong1", "mandarin": "煲汤"}
+ ],
+ "sentence": {"cantonese": "阿媽，今日我幫你買餸同煲湯啦。", "jyutping": "aa3 maa1, gam1 jat6 ngo5 bong1 nei5 maai5 sung3 tung4 bou1 tong1 laa1.", "mandarin": "妈妈，今天我帮你买菜和煲汤吧。"},
+ "tip": "「衫」saam1 的 aa 是长元音，要拉长读；客家话 sam1 的 a 较短，别读短了。另外「抹」mut3 是入声，收 -t 要短促干脆，一出口就收住。"}
